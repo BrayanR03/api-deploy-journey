@@ -42,6 +42,7 @@ Las etapas se documentan individualmente, incluyendo su arquitectura, herramient
 | #  | Stage                 | Documentation                    | Estado           |
 | -- | ------------------------ | ---------------------------------------- | ---------------- |
 | 01 | Despliegue Local | [Stage 1 — Despliegue local](./stage-1-local/Stage_1_Documentation.md)| 🟢 Desarrollado |
+| 02 | Despliegue Contenedores | [Stage 1 — Despliegue contenedores](./stage-2-contenedores/Stage_2_Documentation.md)| 🟢 Desarrollado |
 
 ## 5. Estructura de la Documentación
 
