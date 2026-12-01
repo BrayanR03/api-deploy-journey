@@ -241,6 +241,29 @@ De esta manera, ya no necesitamos ejecutar manualmente cada contenedor ni realiz
 
 Docker Compose permite administrar estos componentes mediante una única configuración, facilitando la reproducción del entorno en diferentes máquinas.
 
+**f). Subir imagen de API a Docker Hub**
+
+En este caso, para facilitar los stages posteriores, se procederá a subir la imagen de la API para una ejecución rápida al ejecutar en un contenedor nuestra API. Para ello, seguiremos los siguientes pasos:
+
+**i. Construir imagen con tu usuario de Docker Hub:**
+
+```bash
+docker build -t usuario_docker_hub/image_api_evaluate_mi .
+```
+
+**ii. Iniciar sesión:**
+
+```bash
+docker login
+```
+
+**iii. Subir imagen:**
+
+```bash
+docker push usuario_docker/image_api_evaluate_mi
+```
+Tu imagen ahora está disponible en la nube y puede descargarse desde cualquier equipo con Docker.
+
 ## 4. Ejecución de la API
 
 Una vez definidos el Dockerfile, `.dockerignore`, `.env` y `docker-compose.yml`, podemos iniciar los servicios de nuestra aplicación mediante:
