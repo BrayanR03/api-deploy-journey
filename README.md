@@ -43,6 +43,7 @@ Las etapas se documentan individualmente, incluyendo su arquitectura, herramient
 | -- | ------------------------ | ---------------------------------------- | ---------------- |
 | 01 | Despliegue Local | [Stage 1 — Despliegue local](./stage-1-local/Stage_1_Documentation.md)| 🟢 Desarrollado |
 | 02 | Despliegue Contenedores | [Stage 2 — Despliegue contenedores](./stage-2-contenedores/Stage_2_Documentation.md)| 🟢 Desarrollado |
+| 03 | Despliegue Cloud (Amazon EC2) | [Stage 2 — Despliegue Cloud EC2](./stage-3-cloud-ec2/Stage_3_Documentation.md)| 🟢 Desarrollado |
 
 ## 5. Estructura de la Documentación
 
