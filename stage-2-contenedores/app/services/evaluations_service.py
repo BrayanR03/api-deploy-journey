@@ -6,6 +6,7 @@ from sqlalchemy.orm import Session
 from ..db.models.evaluations import Evaluations
 from ..repositories.evaluations_repository import evaluations_repository
 from ..utils.helpers import predict_evaluation_model_ml  # ajusta al nombre/ruta real
+# from ..utils.helpers_v2 import predict_evaluation_model_ml # función de variante helper_v2.py
 
 from ..core.config import load_settings
 
@@ -131,6 +132,7 @@ class EvaluationsService:
 
         # 3. Predecir (el modelo recibe 0/1 y diabetes como 0/2, igual que en el entrenamiento)
         result = predict_evaluation_model_ml(path_model=settings.PATH_MODEL_ML_PKL ,data=features) ## Función de predicción (LOCAL)
+        # result = predict_evaluation_model_ml(data=features) ## Función de predicción (S3)
         # 4. Registrar en la BD.
         record = {**data, "result_evaluation": result}
         return self.repository.create(db, record)

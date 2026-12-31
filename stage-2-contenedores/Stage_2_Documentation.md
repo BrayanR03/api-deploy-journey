@@ -373,6 +373,10 @@ Aunque la contenerización permite mejorar la organización, el aislamiento y la
 
 - **Disponibilidad y escalabilidad:** Ejecutar los componentes mediante Docker Compose en una máquina local no proporciona automáticamente alta disponibilidad, balanceo de carga ni escalabilidad distribuida. Estas capacidades requieren infraestructura y mecanismos adicionales.
 
+- **Variantes para la función predict_evaluation_model_ml()**: En este caso, nuestra función tiene 2 variantes, la primera variante en [helpers.py](./app/utils/helpers.py)
+  que permite realizar predicciones a nivel local. La segunda variante [helpers_v2.py](./app/utils/helpers_v2.py) permite realizar predicciones con el modelo .pkl
+  almacenado en Amazon S3. Asimismo, el llamado de esa función en [evaluations_service.py](./app/services/evaluations_service.py) también se modifica.
+
 Estas limitaciones permiten identificar nuevas oportunidades de mejora y justifican la evolución hacia otros escenarios de despliegue, especialmente aquellos que incorporan infraestructura y servicios administrados en la nube.
 
 ## 7. Autor
